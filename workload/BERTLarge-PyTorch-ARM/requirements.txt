@@ -9,7 +9,7 @@ pytest
 pytest-benchmark
 requests
 tabulate
-transformers==5.10.1
+transformers==5.25.0
 MonkeyType
 psutil
 pyyaml
